@@ -1,0 +1,180 @@
+.notes-input-card {
+    margin-bottom: 24px;
+}
+
+.notes-input-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.notes-input-row textarea {
+    flex: 1;
+    min-height: 110px;
+    resize: vertical;
+    padding: 16px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+
+.notes-input-row button {
+    min-width: 150px;
+    height: 58px;
+    background: var(--primary);
+}
+
+.notes-input-row button:hover {
+    background: var(--primary-hover);
+}
+
+/* My Notes */
+.my-notes-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.my-notes-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 24px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.my-notes-header h2 {
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.notes-list {
+    padding: 0;
+}
+
+.note-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 24px;
+    border-bottom: 1px solid var(--border-color);
+    transition: var(--transition);
+}
+
+.note-item .note-checkbox {
+    margin-right: 12px;
+    width: 20px;
+    height: 20px;
+}
+
+.note-item .note-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.note-item .note-text h3,
+.note-item .note-text p {
+    margin: 0;
+}
+
+.note-item:last-child {
+    border-bottom: none;
+}
+
+.note-item:hover {
+    background-color: #f8fafc;
+}
+
+.note-text h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--text-color);
+    margin-bottom: 6px;
+}
+
+.note-text p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.note-actions {
+    display: flex;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.note-checkbox {
+    margin-right: 12px;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.note-text.completed h3,
+.note-text.completed p {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+.action-btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.edit-btn {
+    background: #e0e7ff;
+    color: var(--primary);
+}
+
+.edit-btn:hover {
+    box-shadow: 0 4px 10px rgba(99, 102, 241, 0.25);
+}
+
+.delete-btn {
+    background: #fee2e2;
+    color: var(--danger);
+}
+
+.delete-btn:hover {
+    box-shadow: 0 4px 10px rgba(239, 68, 68, 0.25);
+}
+
+/* Dashboard and shared grids */
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 1rem;
+}
+
+.stat-card {
+    background: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 1rem;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 0.2rem;
+}
+
+.stat-card p {
+    color: var(--text-muted);
+}
+
+.planner-input-card .input-group,
+.habits-input-card .input-group,
+.profile-input-card .input-group {
+    flex-wrap: wrap;
+}
+
+.planner-input-card input,
+.habits-input-card input,
+.profile-input-card input,
+.profile-input-card textarea {
+    min-width: 200px;
+}
